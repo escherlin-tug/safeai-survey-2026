@@ -1,0 +1,32 @@
+("All Metadata":"artificial intelligence" OR "All Metadata":"machine learning" 
+ OR "All Metadata":"deep learning" OR "All Metadata":"neural network" 
+ OR "All Metadata":"reinforcement learning" OR "All Metadata":"learning-based" 
+ OR "All Metadata":"learning-enabled" OR "All Metadata":"AI-enabled" 
+ OR "All Metadata":"machine-learning-enabled" 
+ OR "All Metadata":"learning-enabled component" OR "All Metadata":"data-driven")
+AND
+("All Metadata":"software architecture" OR "All Metadata":"system architecture" 
+ OR "All Metadata":"modular architecture" 
+ OR "All Metadata":"component-based architecture" OR "All Metadata":"modularity" 
+ OR "All Metadata":"architectural pattern" 
+ OR "All Metadata":"separation of concerns" OR "All Metadata":"partitioning" 
+ OR "All Metadata":"isolation" OR "All Metadata":"encapsulation" 
+ OR "All Metadata":"segregation")
+AND
+("All Metadata":"safety-critical" OR "All Metadata":"functional safety" 
+ OR "All Metadata":"system safety" OR "All Metadata":"risk management" 
+ OR "All Metadata":"hazard analysis" OR "All Metadata":"dependability" 
+ OR "All Metadata":"fault tolerance")
+AND
+("All Metadata":"medical device" OR "All Metadata":"software as a medical device" 
+ OR "All Metadata":"SaMD" OR "All Metadata":"medical robot" 
+ OR "All Metadata":"surgical robot" OR "All Metadata":"medical mechatronic" 
+ OR "All Metadata":"interventional system" OR "All Metadata":"healthcare" 
+ OR "All Metadata":"clinical")
+
+Filters applied:
+  Year range: 2017–2026
+  Content type: Conferences, Journals, Early Access
+  Language: English
+
+Results: 58 records (April 4, 2026)

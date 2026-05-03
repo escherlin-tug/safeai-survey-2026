@@ -1,0 +1,31 @@
+TITLE-ABS-KEY(
+  ("artificial intelligence" OR "machine learning" 
+   OR "deep learning" OR "neural network*" 
+   OR "reinforcement learning" OR "learning-based" 
+   OR "learning-enabled" OR "AI-enabled" 
+   OR "machine-learning-enabled" 
+   OR "learning-enabled component" OR "data-driven")
+  AND
+  ("software architecture" OR "system architecture" 
+   OR "modular architecture" 
+   OR "component-based architecture" OR "modularity" 
+   OR "architectural pattern*" 
+   OR "separation of concerns" OR "partitioning" 
+   OR "isolation" OR "encapsulation" OR "segregation")
+  AND
+  ("safety-critical" OR "functional safety" 
+   OR "system safety" OR "risk management" 
+   OR "hazard analysis" OR "dependability" 
+   OR "fault tolerance")
+  AND
+  ("medical device*" OR "software as a medical device" 
+   OR "SaMD" OR "medical robot*" OR "surgical robot*" 
+   OR "medical mechatronic*" OR "interventional system*" 
+   OR "healthcare" OR "clinical")
+)
+AND PUBYEAR > 2016 AND PUBYEAR < 2027
+AND (LIMIT-TO(LANGUAGE, "English"))
+AND (LIMIT-TO(DOCTYPE, "cp") OR LIMIT-TO(DOCTYPE, "ar")
+     OR LIMIT-TO(DOCTYPE, "cr") OR LIMIT-TO(DOCTYPE, "re"))
+
+Results: 45 records (April 4, 2026)

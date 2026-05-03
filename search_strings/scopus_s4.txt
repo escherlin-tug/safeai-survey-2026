@@ -1,0 +1,31 @@
+TITLE-ABS-KEY(
+  ("simplex architecture" OR "safety envelope" 
+   OR "safety cage" OR "safety monitor" 
+   OR "safety wrapper" OR "safety supervisor" 
+   OR "safety filter" OR "mixed-criticality" 
+   OR "safety kernel" OR "fallback mechanism" 
+   OR "runtime assurance" OR "control barrier function" 
+   OR "operational design domain" OR "safety interlock" 
+   OR "n-version" OR "safety bag")
+  AND
+  ("artificial intelligence" OR "machine learning" 
+   OR "deep learning" OR "neural network*" 
+   OR "reinforcement learning" OR "learning-based" 
+   OR "learning-enabled" OR "AI-enabled" 
+   OR "machine-learning-enabled" 
+   OR "learning-enabled component" OR "data-driven")
+  AND
+  ("safety-critical" OR "functional safety" 
+   OR "system safety" OR "risk management" 
+   OR "hazard analysis" OR "dependability" 
+   OR "fault tolerance" OR "safety guarantee*" 
+   OR "safety specification" OR "safe operation" 
+   OR "provably safe" OR "safety property" 
+   OR "safety constraint*" OR "safe reinforcement learning")
+)
+AND PUBYEAR > 2016 AND PUBYEAR < 2027
+AND (LIMIT-TO(LANGUAGE, "English"))
+AND (LIMIT-TO(DOCTYPE, "cp") OR LIMIT-TO(DOCTYPE, "ar")
+     OR LIMIT-TO(DOCTYPE, "cr") OR LIMIT-TO(DOCTYPE, "re"))
+
+Results: 330 records (April 4, 2026)

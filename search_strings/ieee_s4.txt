@@ -1,0 +1,30 @@
+("All Metadata":"simplex architecture" OR "All Metadata":"safety envelope" 
+ OR "All Metadata":"safety cage" OR "All Metadata":"safety monitor" 
+ OR "All Metadata":"safety wrapper" OR "All Metadata":"safety supervisor" 
+ OR "All Metadata":"safety filter" OR "All Metadata":"mixed-criticality" 
+ OR "All Metadata":"safety kernel" OR "All Metadata":"fallback mechanism" 
+ OR "All Metadata":"runtime assurance" OR "All Metadata":"control barrier function" 
+ OR "All Metadata":"operational design domain" OR "All Metadata":"safety interlock" 
+ OR "All Metadata":"n-version" OR "All Metadata":"safety bag")
+AND
+("All Metadata":"artificial intelligence" OR "All Metadata":"machine learning" 
+ OR "All Metadata":"deep learning" OR "All Metadata":"neural network" 
+ OR "All Metadata":"reinforcement learning" OR "All Metadata":"learning-based" 
+ OR "All Metadata":"learning-enabled" OR "All Metadata":"AI-enabled" 
+ OR "All Metadata":"machine-learning-enabled" 
+ OR "All Metadata":"learning-enabled component" OR "All Metadata":"data-driven")
+AND
+("All Metadata":"safety-critical" OR "All Metadata":"functional safety" 
+ OR "All Metadata":"system safety" OR "All Metadata":"risk management" 
+ OR "All Metadata":"hazard analysis" OR "All Metadata":"dependability" 
+ OR "All Metadata":"fault tolerance" OR "All Metadata":"safety guarantee" 
+ OR "All Metadata":"safety specification" OR "All Metadata":"safe operation" 
+ OR "All Metadata":"provably safe" OR "All Metadata":"safety property" 
+ OR "All Metadata":"safety constraint" OR "All Metadata":"safe reinforcement learning")
+
+Filters applied:
+  Year range: 2017–2026
+  Content type: Conferences, Journals, Early Access
+  Language: English
+
+Results: 366 records (April 4, 2026)

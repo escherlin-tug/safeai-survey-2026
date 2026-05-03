@@ -1,0 +1,29 @@
+TITLE-ABS-KEY(
+  ("artificial intelligence" OR "machine learning" 
+   OR "deep learning" OR "neural network*" 
+   OR "learning-based" OR "learning-enabled" 
+   OR "AI-enabled" OR "machine-learning-enabled" 
+   OR "learning-enabled component")
+  AND
+  ("medical device*" OR "software as a medical device" 
+   OR "SaMD" OR "medical robot*" OR "surgical robot*" 
+   OR "healthcare")
+  AND
+  ("regulatory compliance" OR "certification" 
+   OR "certifiability" OR "GMLP" OR "MDR" OR "EU MDR" 
+   OR "Medical Device Regulation" OR "AI Act" 
+   OR "IEC 62304" OR "IEC 61508" 
+   OR "conformity assessment" OR "lifecycle standard*")
+  AND
+  ("software architecture" OR "system architecture" 
+   OR "modular architecture" OR "architectural pattern*" 
+   OR "separation of concerns" OR "partitioning" 
+   OR "safety-critical" OR "functional safety" 
+   OR "assurance")
+)
+AND PUBYEAR > 2016 AND PUBYEAR < 2027
+AND (LIMIT-TO(LANGUAGE, "English"))
+AND (LIMIT-TO(DOCTYPE, "cp") OR LIMIT-TO(DOCTYPE, "ar")
+     OR LIMIT-TO(DOCTYPE, "re") OR LIMIT-TO(DOCTYPE, "cr"))
+
+Results: 54 records (April 4, 2026)

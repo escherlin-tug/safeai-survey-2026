@@ -1,0 +1,29 @@
+("All Metadata":"artificial intelligence" OR "All Metadata":"machine learning" 
+ OR "All Metadata":"deep learning" OR "All Metadata":"neural network" 
+ OR "All Metadata":"learning-based" OR "All Metadata":"learning-enabled" 
+ OR "All Metadata":"AI-enabled" OR "All Metadata":"machine-learning-enabled" 
+ OR "All Metadata":"learning-enabled component")
+AND
+("All Metadata":"medical device" OR "All Metadata":"software as a medical device" 
+ OR "All Metadata":"SaMD" OR "All Metadata":"medical robot" 
+ OR "All Metadata":"surgical robot" OR "All Metadata":"healthcare")
+AND
+("All Metadata":"regulatory compliance" OR "All Metadata":"certification" 
+ OR "All Metadata":"certifiability" OR "All Metadata":"GMLP" 
+ OR "All Metadata":"MDR" OR "All Metadata":"EU MDR" 
+ OR "All Metadata":"Medical Device Regulation" OR "All Metadata":"AI Act" 
+ OR "All Metadata":"IEC 62304" OR "All Metadata":"IEC 61508" 
+ OR "All Metadata":"conformity assessment" OR "All Metadata":"lifecycle standard")
+AND
+("All Metadata":"software architecture" OR "All Metadata":"system architecture" 
+ OR "All Metadata":"modular architecture" OR "All Metadata":"architectural pattern" 
+ OR "All Metadata":"separation of concerns" OR "All Metadata":"partitioning" 
+ OR "All Metadata":"safety-critical" OR "All Metadata":"functional safety" 
+ OR "All Metadata":"assurance")
+
+Filters applied:
+  Year range: 2017–2026
+  Content type: Conferences, Journals, Early Access
+  Language: English
+
+Results: 40 records (April 4, 2026)

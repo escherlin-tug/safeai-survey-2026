@@ -1,0 +1,51 @@
+PRISMA Flow Diagram — Screening Summary
+=======================================
+
+IDENTIFICATION
+  Records from Scopus:                534
+  Records from IEEE Xplore:           665
+  Total records identified:          1199
+
+DEDUPLICATION
+  Duplicates removed:                 262
+  Records after deduplication:        937
+
+TITLE SCREENING (Manual verification by researcher)
+  Excluded (Out of scope):            607
+  Passed to abstract screening:       330
+
+ABSTRACT SCREENING (Conducted by researcher)
+  Excluded:                           180
+  Included directly (IN_FINAL):       123
+  Required full-text review:           27
+
+FULL-TEXT SCREENING (Conducted by researcher)
+  Note: Full-text review was performed as one
+  continuous process by the same researcher
+  Papers reviewed:                     27
+  Included (IN_FINAL):                 18
+  Excluded:                             9
+
+POST-SCREENING EXCLUSIONS
+  Reason: inaccessible publication sources
+  Excluded:                             6
+
+-----------------------------------------------
+FINAL CORPUS
+  Included at abstract screening:     123
+  Included at full-text screening:     18
+  Subtotal before post-screening:     141
+  Post-screening exclusions:            6
+  TOTAL INCLUDED:                     135
+-----------------------------------------------
+
+VERIFICATION CHECK
+  Total identified:                  1199
+  Excluded (Deduplication):           262
+  Excluded (Title):                   607
+  Excluded (Abstract):                180
+  Excluded (Full-text):                 9
+  Excluded (Post-screening):            6
+  Included:                           135
+
+Updated: 2026-05-02
